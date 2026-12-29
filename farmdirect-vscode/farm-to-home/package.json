@@ -1,0 +1,15 @@
+{
+  "name": "farmdirect",
+  "version": "1.0.0",
+  "description": "FarmDirect — Direct farm-to-home marketplace, real-time farmer-customer chat, scheduled pickup/delivery, and farmer dashboard.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test test/api.test.js"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
